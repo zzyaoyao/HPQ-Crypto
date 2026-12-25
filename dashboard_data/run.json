@@ -1,0 +1,16 @@
+{
+  "mode": "full",
+  "phase4": "80/80 PASS (5 exact, 70 rejected/absent, 5 preserved)",
+  "started_utc": "2026-12-25T08:08:42.830948+00:00",
+  "python": "3.11.18",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "logical_cpus": 24,
+  "versions": {
+    "cryptography": "51.0.1",
+    "pqcrypto": "1.0.0",
+    "matplotlib": "3.11.2"
+  },
+  "rows": 25500,
+  "groups": 74
+}
